@@ -61,7 +61,8 @@ The dashboard includes:
 
 The dashboard includes filters for Year, Month, Region, Product Category and Payment Method.
 
- 
+ this link will show you a preview of my dashboard
+ ![E-Commerce Sales Dashboard](dashboard.png)
 
 7. Project Files
 This repository contains the completed Excel workbook, original dataset, dashboard screenshot and other relevant supporting files.
